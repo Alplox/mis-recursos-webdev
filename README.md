@@ -1536,6 +1536,7 @@ Mirrors:
 - <https://ding.yusufcengiz.dev/> (One toast that morphs in place. No dependencies. React, Svelte or plain DOM)
 - <https://verse.rajatsethii.in/> (Spider-Verse inspired text reveal)
 - <https://calligraph.raphaelsalaja.com/> (Fluid text transitions powered by Motion)
+- <https://github.com/antfu/img-auto-parallax> (An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device)
 
 #### REACT Recursos
 
@@ -1635,6 +1636,7 @@ Mirrors:
 - <https://www.sensory-ui.com/>
 - <https://github.com/danielwh2/cuelume>
 - <https://uisfx.com/>
+- <https://buttons.joshwcomeau.com/> (Grabaciones)
 
 ## Guías
 
@@ -2670,6 +2672,9 @@ Mirrors:
 - <https://sand-drive.imaginestudio.fun/>
 - <https://noniv.github.io/atlantis/>
 - <https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah> (The Last Boring Slide)
+- <https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm> (We Taught Sand to Talk)
+- <https://kvyverse.com/octahedral-tree-impostors> (Octahedral Impostors Tutorial in three.js TSL)
+- <https://exponential.scottsun.io/> (Explore a complete, photorealistic spaceship from the inside out in first-person 3D. Built with WebGPU, physically based lighting, and spatial acoustics.)
 
 ## Cheatsheets
 
@@ -3804,6 +3809,7 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/Appllama/appllama-skills> (Agent skills that turn top-grossing app patterns into native-quality mobile screens)
 - <https://github.com/Leonxlnx/cook> (An agent skill for ambitious visual builds that have to hold up next to references: 3D worlds in code, films, launch videos, games and UI)
 - <https://github.com/samber/cc-skills> (marketing, design and engineering skills)
+- <https://github.com/scenario-labs/skills> (Agent Skills that teach AI coding agents how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical.)
 
 #### Design.md
 
@@ -3878,6 +3884,8 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/frankxai/awesome-motion-design-agent-skills> (Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA)
 - <https://github.com/kaankiziltug/logo-design-skill>
 - <https://github.com/Akxan/ppt-agent-skill>
+- <https://github.com/josazar/skill-endless-scene> (Turn an empty 3D scene into an endless cinematic ride)
+- <https://github.com/erkamyaman/unslop-anything>
 
 ### AI Software
 
@@ -4008,6 +4016,7 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/superdesigndev/treg> (OpenRouter for agent tools)
 - <https://github.com/qybaihe/bla> (BLA (Blind LLM Agents) — Adversarial defense shield that protects binaries, Electron apps, JS bundles, Python, and WebAssembly against AI reverse-engineering agents like REA. Poison -> Exhaust -> Hallucinate)
 - <https://www.better-vault.dev/> (Open-source NotebookLM alternative)
+- <https://www.summerengine.com/> ("AI Game Engine")
 
 #### AI Local
 

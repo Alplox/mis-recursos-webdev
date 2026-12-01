@@ -5609,6 +5609,11 @@
                     "name": "https://calligraph.raphaelsalaja.com/",
                     "url": "https://calligraph.raphaelsalaja.com/",
                     "description": "Fluid text transitions powered by Motion"
+                  },
+                  {
+                    "name": "https://github.com/antfu/img-auto-parallax",
+                    "url": "https://github.com/antfu/img-auto-parallax",
+                    "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device"
                   }
                 ],
                 "children": []
@@ -5998,6 +6003,11 @@
           {
             "name": "https://uisfx.com/",
             "url": "https://uisfx.com/"
+          },
+          {
+            "name": "https://buttons.joshwcomeau.com/",
+            "url": "https://buttons.joshwcomeau.com/",
+            "description": "Grabaciones"
           }
         ],
         "children": []
@@ -10186,6 +10196,21 @@
             "name": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
             "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
             "description": "The Last Boring Slide"
+          },
+          {
+            "name": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm",
+            "url": "https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm",
+            "description": "We Taught Sand to Talk"
+          },
+          {
+            "name": "https://kvyverse.com/octahedral-tree-impostors",
+            "url": "https://kvyverse.com/octahedral-tree-impostors",
+            "description": "Octahedral Impostors Tutorial in three.js TSL"
+          },
+          {
+            "name": "https://exponential.scottsun.io/",
+            "url": "https://exponential.scottsun.io/",
+            "description": "Explore a complete, photorealistic spaceship from the inside out in first-person 3D. Built with WebGPU, physically based lighting, and spatial acoustics."
           }
         ],
         "children": []
@@ -14858,6 +14883,11 @@
                 "name": "https://github.com/samber/cc-skills",
                 "url": "https://github.com/samber/cc-skills",
                 "description": "marketing, design and engineering skills"
+              },
+              {
+                "name": "https://github.com/scenario-labs/skills",
+                "url": "https://github.com/scenario-labs/skills",
+                "description": "Agent Skills that teach AI coding agents how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical."
               }
             ],
             "children": []
@@ -15159,6 +15189,15 @@
               {
                 "name": "https://github.com/Akxan/ppt-agent-skill",
                 "url": "https://github.com/Akxan/ppt-agent-skill"
+              },
+              {
+                "name": "https://github.com/josazar/skill-endless-scene",
+                "url": "https://github.com/josazar/skill-endless-scene",
+                "description": "Turn an empty 3D scene into an endless cinematic ride"
+              },
+              {
+                "name": "https://github.com/erkamyaman/unslop-anything",
+                "url": "https://github.com/erkamyaman/unslop-anything"
               }
             ],
             "children": []
@@ -15775,6 +15814,11 @@
             "name": "https://www.better-vault.dev/",
             "url": "https://www.better-vault.dev/",
             "description": "Open-source NotebookLM alternative"
+          },
+          {
+            "name": "https://www.summerengine.com/",
+            "url": "https://www.summerengine.com/",
+            "description": "\"AI Game Engine\""
           }
         ],
         "children": [
