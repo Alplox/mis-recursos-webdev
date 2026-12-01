@@ -829,6 +829,7 @@ Mirrors:
 - <https://www.kittl.com/>
 - <https://milkshake.app/>
 - <https://avnac.design/>
+- <https://kite.new/> (Kite: editor de diseño UI donde agentes de IA como Claude, ChatGPT, Cursor o Codex, vía MCP, y tu equipo editan el mismo archivo; copia a Figma o como HTML/React/Tailwind; plan gratis)
 - <https://www.gatheros.co/> (MacOS, Organizador de referencias)
 - <https://github.com/JetSquirrel/gpui-kit-canvas> (Sketch GPUI Kit screens in the browser and turn them into vibe-coding prompts)
 - <https://github.com/lnkiai/m3e-canvas> (Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts)
