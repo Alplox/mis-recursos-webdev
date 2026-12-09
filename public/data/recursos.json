@@ -242,6 +242,10 @@
         "url": "https://designengineer.tools/"
       },
       {
+        "name": "https://jellykit.site/",
+        "url": "https://jellykit.site/"
+      },
+      {
         "name": "https://mrfreetools.com/tools/",
         "url": "https://mrfreetools.com/tools/"
       },
@@ -7166,6 +7170,10 @@
             "name": "https://study.devatlas.site/",
             "url": "https://study.devatlas.site/",
             "description": "backend engineering, one note at a time"
+          },
+          {
+            "name": "https://networksciencebook.com/chapter/0",
+            "url": "https://networksciencebook.com/chapter/0"
           }
         ],
         "children": []
@@ -9937,6 +9945,10 @@
         "level": 3,
         "links": [
           {
+            "name": "https://x.com/threejs",
+            "url": "https://x.com/threejs"
+          },
+          {
             "name": "https://github.com/MengTo/threeui",
             "url": "https://github.com/MengTo/threeui"
           },
@@ -10148,7 +10160,8 @@
           },
           {
             "name": "https://tokyodrift.mindblown.ai/",
-            "url": "https://tokyodrift.mindblown.ai/"
+            "url": "https://tokyodrift.mindblown.ai/",
+            "description": "Driving game with Tokyo's real 3D city data"
           },
           {
             "name": "https://cesarbravo.me/webut/",
@@ -10210,7 +10223,42 @@
           {
             "name": "https://exponential.scottsun.io/",
             "url": "https://exponential.scottsun.io/",
-            "description": "Explore a complete, photorealistic spaceship from the inside out in first-person 3D. Built with WebGPU, physically based lighting, and spatial acoustics."
+            "description": "Explore a complete, photorealistic spaceship from the inside out in first-person 3D. Built with WebGPU, physically based lighting, and spatial acoustics"
+          },
+          {
+            "name": "https://gtalisbon.vercel.app/",
+            "url": "https://gtalisbon.vercel.app/",
+            "description": "1-to-1 Lisbon GTA game that runs in your browser"
+          },
+          {
+            "name": "https://github.com/deqwreew-oss/haruko-waits",
+            "url": "https://github.com/deqwreew-oss/haruko-waits",
+            "description": "3D first-person psychological anime game running right in the browser"
+          },
+          {
+            "name": "https://gist.github.com/shridharathi/2b7d035f0c1a571496a0fbee896f3a7d",
+            "url": "https://gist.github.com/shridharathi/2b7d035f0c1a571496a0fbee896f3a7d",
+            "description": "GLSL"
+          },
+          {
+            "name": "https://play.liyue.io/filament/",
+            "url": "https://play.liyue.io/filament/",
+            "description": "NSFW, Rasgar tela de piernas con las manos"
+          },
+          {
+            "name": "https://threeui.com/cloud-pass",
+            "url": "https://threeui.com/cloud-pass",
+            "description": "Endless motorcycle ride"
+          },
+          {
+            "name": "https://low-sun-five.vercel.app/",
+            "url": "https://low-sun-five.vercel.app/",
+            "description": "WebGL2, open-road driving and crash game"
+          },
+          {
+            "name": "https://github.com/Misakago/langcore-live2d-studio",
+            "url": "https://github.com/Misakago/langcore-live2d-studio",
+            "description": "A zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore"
           }
         ],
         "children": []
@@ -10941,6 +10989,11 @@
           {
             "name": "https://cyb3rmaddy.substack.com/",
             "url": "https://cyb3rmaddy.substack.com/"
+          },
+          {
+            "name": "https://newsletter.squishy.computer/",
+            "url": "https://newsletter.squishy.computer/",
+            "description": "Networking"
           }
         ],
         "children": []
@@ -14888,6 +14941,15 @@
                 "name": "https://github.com/scenario-labs/skills",
                 "url": "https://github.com/scenario-labs/skills",
                 "description": "Agent Skills that teach AI coding agents how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical."
+              },
+              {
+                "name": "https://github.com/LaurentiuGabriel/unreal-game-assets-creation-skill",
+                "url": "https://github.com/LaurentiuGabriel/unreal-game-assets-creation-skill"
+              },
+              {
+                "name": "https://github.com/LaurentiuGabriel/learnscape",
+                "url": "https://github.com/LaurentiuGabriel/learnscape",
+                "description": "skill for building isometric explorable explainers"
               }
             ],
             "children": []
@@ -15018,7 +15080,8 @@
               },
               {
                 "name": "https://github.com/MengTo/Skills",
-                "url": "https://github.com/MengTo/Skills"
+                "url": "https://github.com/MengTo/Skills",
+                "description": "A curated collection of agent skills for designers and builders using AI coding agents to build rich user interfaces, playable games, frontend systems, agent loops, automations, and reusable workflows."
               },
               {
                 "name": "https://github.com/Nutlope/hallmark",
@@ -16627,6 +16690,11 @@
             "name": "https://github.com/Overrid3CL/cv-tailor",
             "url": "https://github.com/Overrid3CL/cv-tailor",
             "description": "Turn your AI agent into your job-application assistant with MCP"
+          },
+          {
+            "name": "https://github.com/elC0mpa/cv-tailor-skill",
+            "url": "https://github.com/elC0mpa/cv-tailor-skill",
+            "description": "A global AI agent skill for tailoring results-oriented Markdown CVs from your role-specific base CVs and a personal facts.md guardrails file"
           }
         ],
         "children": [

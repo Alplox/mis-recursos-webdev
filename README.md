@@ -181,6 +181,7 @@ Mirrors:
 - <https://www.cliputils.com/> (Toolkit)
 - <https://www.uwarp.design/> (Toolkit)
 - <https://designengineer.tools/>
+- <https://jellykit.site/>
 - <https://mrfreetools.com/tools/>
 - <https://www.fetoolkit.io/>
 - <https://baseline.is/tools/>
@@ -1911,6 +1912,7 @@ Mirrors:
 - <https://github.com/patchy631/ai-engineering-hub>
 - <https://grahamhelton.github.io/harness-engineering-workshop-book/introduction.html>
 - <https://study.devatlas.site/> (backend engineering, one note at a time)
+- <https://networksciencebook.com/chapter/0>
 
 ### Udemy
 
@@ -2610,6 +2612,7 @@ Mirrors:
 
 [↑](#tabla-de-contenido)
 
+- <https://x.com/threejs>
 - <https://github.com/MengTo/threeui>
 - <https://github.com/cortiz2894/stylized-components>
 - <https://github.com/SamG-Coder/threepp>
@@ -2660,7 +2663,7 @@ Mirrors:
 - <https://bloomvale.vercel.app/> (juego inspirado en pokopia, minecraft, animal crossing)
 - <https://threejsroadmap.com/assets/threejs-water-pro> (Pagada)
 - <https://maad-maxxing.vercel.app/>
-- <https://tokyodrift.mindblown.ai/>
+- <https://tokyodrift.mindblown.ai/> (Driving game with Tokyo's real 3D city data)
 - <https://cesarbravo.me/webut/>
 - <https://github.com/ChetasLua/crimson-loong>
 - <https://github.com/thebuggeddev/books>
@@ -2674,7 +2677,14 @@ Mirrors:
 - <https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah> (The Last Boring Slide)
 - <https://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm> (We Taught Sand to Talk)
 - <https://kvyverse.com/octahedral-tree-impostors> (Octahedral Impostors Tutorial in three.js TSL)
-- <https://exponential.scottsun.io/> (Explore a complete, photorealistic spaceship from the inside out in first-person 3D. Built with WebGPU, physically based lighting, and spatial acoustics.)
+- <https://exponential.scottsun.io/> (Explore a complete, photorealistic spaceship from the inside out in first-person 3D. Built with WebGPU, physically based lighting, and spatial acoustics)
+- <https://gtalisbon.vercel.app/> (1-to-1 Lisbon GTA game that runs in your browser)
+- <https://github.com/deqwreew-oss/haruko-waits> (3D first-person psychological anime game running right in the browser)
+- <https://gist.github.com/shridharathi/2b7d035f0c1a571496a0fbee896f3a7d> (GLSL)
+- <https://play.liyue.io/filament/> (NSFW, Rasgar tela de piernas con las manos)
+- <https://threeui.com/cloud-pass> (Endless motorcycle ride)
+- <https://low-sun-five.vercel.app/> (WebGL2, open-road driving and crash game)
+- <https://github.com/Misakago/langcore-live2d-studio> (A zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore)
 
 ## Cheatsheets
 
@@ -2870,6 +2880,7 @@ Mirrors:
 - <https://deploymentsafety.openai.com/>
 - <https://grahamhelton.com/blog>
 - <https://cyb3rmaddy.substack.com/>
+- <https://newsletter.squishy.computer/> (Networking)
 
 ### Inspiración exclusivamente
 
@@ -3810,6 +3821,8 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/Leonxlnx/cook> (An agent skill for ambitious visual builds that have to hold up next to references: 3D worlds in code, films, launch videos, games and UI)
 - <https://github.com/samber/cc-skills> (marketing, design and engineering skills)
 - <https://github.com/scenario-labs/skills> (Agent Skills that teach AI coding agents how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical.)
+- <https://github.com/LaurentiuGabriel/unreal-game-assets-creation-skill>
+- <https://github.com/LaurentiuGabriel/learnscape> (skill for building isometric explorable explainers)
 
 #### Design.md
 
@@ -3844,7 +3857,7 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://pols.dev/slop>
 - <https://www.typeui.sh/#pricing> (Pagada, Requiere cuenta)
 - <https://github.com/petergyang/no-ai-slop>
-- <https://github.com/MengTo/Skills>
+- <https://github.com/MengTo/Skills> (A curated collection of agent skills for designers and builders using AI coding agents to build rich user interfaces, playable games, frontend systems, agent loops, automations, and reusable workflows.)
 - <https://github.com/Nutlope/hallmark>
 - <https://github.com/Trystan-SA/claude-design-system-prompt/blob/main/README.md>
 - <https://commandcode.ai/docs/design>
@@ -4247,6 +4260,7 @@ También conocidos como: pagan por tarea
 - <https://www.theantijobboard.com/> (AI, Pagada)
 - <https://higo.wtf/> (AI, Telegram Bot)
 - <https://github.com/Overrid3CL/cv-tailor> (Turn your AI agent into your job-application assistant with MCP)
+- <https://github.com/elC0mpa/cv-tailor-skill> (A global AI agent skill for tailoring results-oriented Markdown CVs from your role-specific base CVs and a personal facts.md guardrails file)
 
 #### CV
 
