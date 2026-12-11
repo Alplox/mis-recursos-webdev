@@ -3683,7 +3683,7 @@ Mirrors:
 - <https://vercel.com/eve>
 - <https://github.com/AbuZar-Ansarii/VoidClaw-Agent>
 - <https://github.com/upstash/context7>
-- <https://github.com/cheahjs/free-llm-api-resources>
+- <https://github.com/mnfst/awesome-free-llm-apis>
 - <https://directory.ora.ai/> (Directorio de sitios/recursos LLM ready)
 - <https://github.com/Fission-AI/OpenSpec> (Spec-driven development (SDD) for AI coding assistants)
 - <https://github.com/NLACE-COM/mcp-supermercados-cl> (Servidor MCP para buscar productos, comparar precios y armar lista de compra en supermercados chilenos)
