@@ -3955,6 +3955,11 @@
                 "url": "https://zed.dev/"
               },
               {
+                "name": "https://github.com/rokartur/rscode",
+                "url": "https://github.com/rokartur/rscode",
+                "description": "Visual Studio Code, rebuilt in Rust"
+              },
+              {
                 "name": "https://cursor.com/",
                 "url": "https://cursor.com/",
                 "description": "Pagada, Gratis con peticiones limitadas"
@@ -10259,6 +10264,49 @@
             "name": "https://github.com/Misakago/langcore-live2d-studio",
             "url": "https://github.com/Misakago/langcore-live2d-studio",
             "description": "A zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore"
+          },
+          {
+            "name": "https://www.spawn.co/@mattshumer/aftershock",
+            "url": "https://www.spawn.co/@mattshumer/aftershock",
+            "description": "destruction game"
+          },
+          {
+            "name": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+            "url": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+            "description": "open-world racing game inspired by Forza Horizon set in dystopian cyberpunk metropolis"
+          },
+          {
+            "name": "https://github.com/earthtojake/swing",
+            "url": "https://github.com/earthtojake/swing",
+            "description": "An open-world, third-person web-swinging game in a painterly Brooklyn at dusk"
+          },
+          {
+            "name": "https://github.com/lovisdotio/cloud-lab",
+            "url": "https://github.com/lovisdotio/cloud-lab",
+            "description": "A real-time volumetric cloud renderer for WebGL 2"
+          },
+          {
+            "name": "https://github.com/norio/tokyo-platform",
+            "url": "https://github.com/norio/tokyo-platform",
+            "description": "Walk through Kōenji Station, Tokyo, in 2026 and 2126. A first-person Three.js experience"
+          },
+          {
+            "name": "https://developers.openai.com/showcase/afterlight",
+            "url": "https://developers.openai.com/showcase/afterlight"
+          },
+          {
+            "name": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+            "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+            "description": "Photorealism pool"
+          },
+          {
+            "name": "https://max7.dev/tide",
+            "url": "https://max7.dev/tide",
+            "description": "shark game"
+          },
+          {
+            "name": "https://titanic.polyworld.workers.dev/",
+            "url": "https://titanic.polyworld.workers.dev/"
           }
         ],
         "children": []
@@ -11893,6 +11941,10 @@
           {
             "name": "https://eastasiangraphicsarchive.com/",
             "url": "https://eastasiangraphicsarchive.com/"
+          },
+          {
+            "name": "https://developers.openai.com/showcase",
+            "url": "https://developers.openai.com/showcase"
           }
         ],
         "children": []
@@ -12990,6 +13042,11 @@
               {
                 "name": "https://github.com/lynote-ai/humanize-text",
                 "url": "https://github.com/lynote-ai/humanize-text"
+              },
+              {
+                "name": "https://github.com/Vuadens/dager-method",
+                "url": "https://github.com/Vuadens/dager-method",
+                "description": "Skill de Claude para estudiar mejor: técnicas de Dot Dager + evidencia sobre aprendizaje"
               }
             ],
             "children": []
@@ -14329,8 +14386,8 @@
             "url": "https://github.com/upstash/context7"
           },
           {
-            "name": "https://github.com/cheahjs/free-llm-api-resources",
-            "url": "https://github.com/cheahjs/free-llm-api-resources"
+            "name": "https://github.com/mnfst/awesome-free-llm-apis",
+            "url": "https://github.com/mnfst/awesome-free-llm-apis"
           },
           {
             "name": "https://directory.ora.ai/",
@@ -14574,6 +14631,11 @@
             "name": "https://github.com/JustVugg/colibri",
             "url": "https://github.com/JustVugg/colibri",
             "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own"
+          },
+          {
+            "name": "https://github.com/Recreate-AAA/Recreate-AAA",
+            "url": "https://github.com/Recreate-AAA/Recreate-AAA",
+            "description": "Rebuild a playable browser game from a gameplay recording, with your own coding agent"
           }
         ],
         "children": [
@@ -14950,6 +15012,20 @@
                 "name": "https://github.com/LaurentiuGabriel/learnscape",
                 "url": "https://github.com/LaurentiuGabriel/learnscape",
                 "description": "skill for building isometric explorable explainers"
+              },
+              {
+                "name": "https://github.com/cursor/plugins",
+                "url": "https://github.com/cursor/plugins",
+                "description": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest"
+              },
+              {
+                "name": "https://github.com/malonehedges/XQC-SWARM",
+                "url": "https://github.com/malonehedges/XQC-SWARM",
+                "description": "meme skill"
+              },
+              {
+                "name": "https://github.com/TubeLabHQ/youtube-research-skills",
+                "url": "https://github.com/TubeLabHQ/youtube-research-skills"
               }
             ],
             "children": []

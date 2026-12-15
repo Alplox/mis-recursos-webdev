@@ -1134,6 +1134,7 @@ Mirrors:
 - <https://www.vim.org/>
 - <https://notepad-plus-plus.org/>
 - <https://zed.dev/>
+- <https://github.com/rokartur/rscode> (Visual Studio Code, rebuilt in Rust)
 - <https://cursor.com/> (Pagada, Gratis con peticiones limitadas)
 - <https://windsurf.com/>
 - <https://antigravity.google/>
@@ -2685,6 +2686,15 @@ Mirrors:
 - <https://threeui.com/cloud-pass> (Endless motorcycle ride)
 - <https://low-sun-five.vercel.app/> (WebGL2, open-road driving and crash game)
 - <https://github.com/Misakago/langcore-live2d-studio> (A zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore)
+- <https://www.spawn.co/@mattshumer/aftershock> (destruction game)
+- <https://shuto-edenfall.tokengremlin.chatgpt.site/> (open-world racing game inspired by Forza Horizon set in dystopian cyberpunk metropolis)
+- <https://github.com/earthtojake/swing> (An open-world, third-person web-swinging game in a painterly Brooklyn at dusk)
+- <https://github.com/lovisdotio/cloud-lab> (A real-time volumetric cloud renderer for WebGL 2)
+- <https://github.com/norio/tokyo-platform> (Walk through Kōenji Station, Tokyo, in 2026 and 2126. A first-person Three.js experience)
+- <https://developers.openai.com/showcase/afterlight>
+- <https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne> (Photorealism pool)
+- <https://max7.dev/tide> (shark game)
+- <https://titanic.polyworld.workers.dev/>
 
 ## Cheatsheets
 
@@ -3101,6 +3111,7 @@ Mirrors:
 - <https://pixlpin.com/>
 - <https://abtest.design/>
 - <https://eastasiangraphicsarchive.com/>
+- <https://developers.openai.com/showcase>
 
 ## Cursos de pago
 
@@ -3377,6 +3388,7 @@ Mirrors:
 - <https://github.com/wondelai/skills> (Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys)
 - <https://github.com/conorbronsdon/avoid-ai-writing>
 - <https://github.com/lynote-ai/humanize-text>
+- <https://github.com/Vuadens/dager-method> (Skill de Claude para estudiar mejor: técnicas de Dot Dager + evidencia sobre aprendizaje)
 
 ### AI Imágenes
 
@@ -3733,6 +3745,7 @@ Mirrors:
 - <https://antiwebslop.com> (Freemium)
 - <https://github.com/rohitg00/agentmemory> (Persistent memory for AI coding agents based on real-world benchmarks)
 - <https://github.com/JustVugg/colibri> (A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own)
+- <https://github.com/Recreate-AAA/Recreate-AAA> (Rebuild a playable browser game from a gameplay recording, with your own coding agent)
 
 #### Skills AI Vibe Coding
 
@@ -3823,6 +3836,9 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/scenario-labs/skills> (Agent Skills that teach AI coding agents how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical.)
 - <https://github.com/LaurentiuGabriel/unreal-game-assets-creation-skill>
 - <https://github.com/LaurentiuGabriel/learnscape> (skill for building isometric explorable explainers)
+- <https://github.com/cursor/plugins> (Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest)
+- <https://github.com/malonehedges/XQC-SWARM> (meme skill)
+- <https://github.com/TubeLabHQ/youtube-research-skills>
 
 #### Design.md
 
