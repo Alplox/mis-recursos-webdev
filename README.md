@@ -3389,6 +3389,7 @@ Mirrors:
 - <https://github.com/conorbronsdon/avoid-ai-writing>
 - <https://github.com/lynote-ai/humanize-text>
 - <https://github.com/Vuadens/dager-method> (Skill de Claude para estudiar mejor: técnicas de Dot Dager + evidencia sobre aprendizaje)
+- <https://github.com/healthvietnam/healthvietnam.com> (5 Agent Skills en formato SKILL.md para referencia médica y nutricional, servidor MCP remoto sin autenticación, 16 calculadoras clínicas gratuitas y directorio CC BY 4.0 en 15 idiomas)
 
 ### AI Imágenes
 
