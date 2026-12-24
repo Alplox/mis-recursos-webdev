@@ -1630,6 +1630,7 @@ Mirrors:
 - <https://arindam200.github.io/termui/> (shadcn-style terminal UI components for React + Ink)
 - <https://transition-kit.space/>
 - <https://ui.wensity.com/>
+- <https://gelatinui.com/> (Freemium)
 
 ### Web Audio API
 
@@ -2285,6 +2286,7 @@ Mirrors:
 - <https://www.zapsplat.com/>
 - <https://tuna.voicemod.net/>
 - <https://www.animaudios.com/> (Lineas de diálogos)
+- <https://opennsfw.carrd.co/> (Collaborative NSFW Sound Resource)
 
 ### Hosting Gratuito
 
@@ -2569,6 +2571,7 @@ Mirrors:
 - <https://experiments.thisiswhitespace.com/one-time-code>
 - <https://codepen.io/EntropyReversed/pen/VYZVGpq> (Gooey Button with SVG Mask & Framer Motion)
 - <https://devouringdetails.com/mantras>
+- <https://github.com/githyperplexed/chrome-button>
 
 #### Typewriter effect
 
@@ -2695,6 +2698,11 @@ Mirrors:
 - <https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne> (Photorealism pool)
 - <https://max7.dev/tide> (shark game)
 - <https://titanic.polyworld.workers.dev/>
+- <https://the-human-atlas.openai.chatgpt.site/>
+- <https://tazz-lastdrop.vercel.app/> (Hill climb racing)
+- <https://hand.qwinty.my/> (hand in a sheer white floral lace glove with a baroque pearl ring in soft window light)
+- <https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA> (downhill longboarding game)
+- <https://github.com/spawnite/arcade/tree/main/too-close> (multiplayer tornado chasing game)
 
 ## Cheatsheets
 
@@ -3746,6 +3754,7 @@ Mirrors:
 - <https://github.com/rohitg00/agentmemory> (Persistent memory for AI coding agents based on real-world benchmarks)
 - <https://github.com/JustVugg/colibri> (A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own)
 - <https://github.com/Recreate-AAA/Recreate-AAA> (Rebuild a playable browser game from a gameplay recording, with your own coding agent)
+- <https://github.com/the-shop/mitnc> (Permissive MIT-style terms for everyone — except Anthropic, PBC)
 
 #### Skills AI Vibe Coding
 
@@ -3941,6 +3950,7 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://www.orchids.app/> (IDE)
 - <https://gui.usecornercase.dev/> (IDE)
 - <https://ampcode.com/> (IDE Agentic coding)
+- <https://www.raycast.com/agents> (MacOs, IDE Agentic coding)
 - <https://factory.ai/> (CLI Agentic coding)
 - <https://herdr.dev/> (CLI Agentic coding)
 - <https://github.com/JetBrains/thinkrail> (IDE, Vibe code with pi in a lightweight, real IDE that customises itself around the way you work)
@@ -3966,6 +3976,8 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/tinyhumansai/openhuman> ("personal AI assistant")
 - <https://github.com/leepokai/Codync> ("personal AI assistant")
 - <https://github.com/first-tree-ai/opentag> ("personal AI assistant")
+- <https://github.com/walidboulanouar/freefall> (open-source alternative to OpenAI Skydive)
+- <https://github.com/NVIDIA/NOCA> (NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines)
 - <https://muse.ai/> (Requiere cuenta)
 - <https://www.agent-one.dev/> (Pagada, Requiere cuenta)
 - <https://wajo.ai/> (Pagada, Requiere cuenta)
@@ -4160,6 +4172,7 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48678.html>
 - <https://amchamchile.cl/trabaja-con-nosotros/>
 - <https://www.fastcheck.cl/nosotros/trabaja-con-nosotros>
+- <https://jobs.lever.co/fintual/>
 
 ### Remoto
 

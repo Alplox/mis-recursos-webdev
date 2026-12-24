@@ -5988,6 +5988,11 @@
                   {
                     "name": "https://ui.wensity.com/",
                     "url": "https://ui.wensity.com/"
+                  },
+                  {
+                    "name": "https://gelatinui.com/",
+                    "url": "https://gelatinui.com/",
+                    "description": "Freemium"
                   }
                 ],
                 "children": []
@@ -8624,6 +8629,11 @@
             "name": "https://www.animaudios.com/",
             "url": "https://www.animaudios.com/",
             "description": "Lineas de diálogos"
+          },
+          {
+            "name": "https://opennsfw.carrd.co/",
+            "url": "https://opennsfw.carrd.co/",
+            "description": "Collaborative NSFW Sound Resource"
           }
         ],
         "children": []
@@ -9801,6 +9811,10 @@
           {
             "name": "https://devouringdetails.com/mantras",
             "url": "https://devouringdetails.com/mantras"
+          },
+          {
+            "name": "https://github.com/githyperplexed/chrome-button",
+            "url": "https://github.com/githyperplexed/chrome-button"
           }
         ],
         "children": [
@@ -10307,6 +10321,30 @@
           {
             "name": "https://titanic.polyworld.workers.dev/",
             "url": "https://titanic.polyworld.workers.dev/"
+          },
+          {
+            "name": "https://the-human-atlas.openai.chatgpt.site/",
+            "url": "https://the-human-atlas.openai.chatgpt.site/"
+          },
+          {
+            "name": "https://tazz-lastdrop.vercel.app/",
+            "url": "https://tazz-lastdrop.vercel.app/",
+            "description": "Hill climb racing"
+          },
+          {
+            "name": "https://hand.qwinty.my/",
+            "url": "https://hand.qwinty.my/",
+            "description": "hand in a sheer white floral lace glove with a baroque pearl ring in soft window light"
+          },
+          {
+            "name": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+            "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+            "description": "downhill longboarding game"
+          },
+          {
+            "name": "https://github.com/spawnite/arcade/tree/main/too-close",
+            "url": "https://github.com/spawnite/arcade/tree/main/too-close",
+            "description": "multiplayer tornado chasing game"
           }
         ],
         "children": []
@@ -14636,6 +14674,11 @@
             "name": "https://github.com/Recreate-AAA/Recreate-AAA",
             "url": "https://github.com/Recreate-AAA/Recreate-AAA",
             "description": "Rebuild a playable browser game from a gameplay recording, with your own coding agent"
+          },
+          {
+            "name": "https://github.com/the-shop/mitnc",
+            "url": "https://github.com/the-shop/mitnc",
+            "description": "Permissive MIT-style terms for everyone — except Anthropic, PBC"
           }
         ],
         "children": [
@@ -15450,6 +15493,11 @@
             "description": "IDE Agentic coding"
           },
           {
+            "name": "https://www.raycast.com/agents",
+            "url": "https://www.raycast.com/agents",
+            "description": "MacOs, IDE Agentic coding"
+          },
+          {
             "name": "https://factory.ai/",
             "url": "https://factory.ai/",
             "description": "CLI Agentic coding"
@@ -15573,6 +15621,16 @@
             "name": "https://github.com/first-tree-ai/opentag",
             "url": "https://github.com/first-tree-ai/opentag",
             "description": "\"personal AI assistant\""
+          },
+          {
+            "name": "https://github.com/walidboulanouar/freefall",
+            "url": "https://github.com/walidboulanouar/freefall",
+            "description": "open-source alternative to OpenAI Skydive"
+          },
+          {
+            "name": "https://github.com/NVIDIA/NOCA",
+            "url": "https://github.com/NVIDIA/NOCA",
+            "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines"
           },
           {
             "name": "https://muse.ai/",
@@ -16343,6 +16401,10 @@
               {
                 "name": "https://www.fastcheck.cl/nosotros/trabaja-con-nosotros",
                 "url": "https://www.fastcheck.cl/nosotros/trabaja-con-nosotros"
+              },
+              {
+                "name": "https://jobs.lever.co/fintual/",
+                "url": "https://jobs.lever.co/fintual/"
               }
             ],
             "children": []
