@@ -244,6 +244,7 @@ Mirrors:
 - <https://www.zamzar.com/> (file conversion)
 - <https://fakeupdate.net/>
 - <https://www.ilovepdf.com/>
+- <https://sign.bunnypdf.com/es/sign-pdf/> (Dibujar una firma y colocarla en un PDF en el navegador, sin certificado digital)
 - <https://goodbrief.io/>
 - <https://diffshub.com/>
 - <https://github.com/YamilAyma/enlaces-para-desarrolladores>
@@ -589,6 +590,7 @@ Mirrors:
 - <https://imagecompressor.com/> (Comprimir imágenes)
 - <https://compressimage.io/> (Comprimir imágenes)
 - <https://tinypng.com/> (Comprimir imágenes)
+- <https://bunnycleaner.com/es/heic-to-jpg/> (Convertir hasta 10 fotos HEIC o HEIF a JPG sin subirlas a un servidor)
 - <https://shortpixel.com/> (Comprimir imágenes)
 - <https://www.iconfinder.com/> (Buscar iconos)
 - <https://match.color.io/> (Inserta una imagen y prueba diversas tonalidades)
