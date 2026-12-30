@@ -835,6 +835,7 @@ Mirrors:
 - <https://github.com/lnkiai/m3e-canvas> (Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts)
 - <https://www.designeng.tools/>
 - <https://github.com/szymonkaliski/Archivist> (Tool for archiving and exploring)
+- <https://github.com/anomalyco/bleed>
 
 #### Figma plugin
 
@@ -1242,6 +1243,8 @@ Mirrors:
 - <https://github.com/YOLOW92/pagesift> (High-performance, memory-bounded web scraping and extraction engine built for AI agents and LLM pipelines)
 - <https://github.com/donutbrowser/donutbrowser> (Open Source Anti-Detect Browser)
 - <https://teapawt.net/> (Search public posts without ads, tracking, or an account)
+- <https://github.com/context-dot-dev/blood-browser> (A headless browser written in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file)
+- <https://github.com/cloudflare/kitesurf> (an experimental browser engine that runs on Cloudflare Workers)
 
 #### Editores video
 
@@ -1333,6 +1336,8 @@ Mirrors:
 - <https://github.com/expo/exact> (Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them)
 - <https://lithos.software/> (a GPU-accelerated, node-based terrain editor for Mac, Windows, and Linux)
 - <https://github.com/taleshape-com/shaper> (Visualize and share your data. All in SQL. Powered by DuckDB)
+- <https://github.com/tuzuminami/symplect3d> (CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust)
+- <https://github.com/hashgraph-online/awesome-blood>
 
 #### JS Recursos
 
@@ -1563,6 +1568,7 @@ Mirrors:
 - <https://nativecook.dev/> (Mobile UI blocks, cooked for React Native, Swift and Kotlin)
 - <https://github.com/thesysdev/openui> (a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language)
 - <https://github.com/Sam721166/stick-it-up> (A collection of handcrafted vector, metallic chrome, and pixel art sticker components for React & Next.js with realistic 3D vinyl peel physics)
+- <https://gaussian-splat-lite.vercel.app/docs/>
 
 ##### Componentes
 
@@ -1986,6 +1992,7 @@ Mirrors:
 - <https://codeberg.org/ethical-foss/ai-free-foss-alternatives>
 - <https://interneto.github.io/>
 - <https://freesaasrepos.surge.sh/>
+- <https://github.com/Darkmintis/NoCost> (open-source directory of free developer tools, APIs, and services)
 
 ### Iconos Gratuitos
 
@@ -2123,6 +2130,17 @@ Mirrors:
 - <https://github.com/googlefonts/noto-emoji>
 - <https://bryllim.github.io/workout-guide/>
 - <https://kitbitz.art/>
+- <https://sketchfab.com/3d-models?features=downloadable> (3D Assets)
+- <https://github.com/KhronosGroup/glTF-Sample-Assets> (3D Assets)
+- <https://opengameart.org/art-search-advanced?field_art_type_tid[]=10> (3D Assets)
+- <https://github.com/nasa/NASA-3D-Resources> (3D Assets)
+- <https://www.sharetextures.com/> (3D Assets)
+- <https://studio.blender.org/characters/> (3D Assets)
+- <https://github.com/KayKit-Game-Assets> (3D Assets)
+- <https://kenney.nl/assets/category:3D> (3D Assets)
+- <https://quaternius.com/> (3D Assets)
+- <https://polyhaven.com/models> (3D Assets)
+- <https://huggingface.co/datasets/allenai/objaverse> (3D Assets)
 
 ### Imágenes Gratuitas
 
@@ -2174,6 +2192,8 @@ Mirrors:
 - <https://texturelabs.org/>
 - <https://www.nga.gov/artworks/free-images-and-open-access> (CC0)
 - <https://www.magnific.com/search?format=search&last_filter=query&last_value=&selection=1>
+- <https://www.cgbookcase.com/textures> (Texturas)
+- <https://ambientcg.com/list?sort=popular> (Texturas)
 
 ### Vídeos Gratuitos
 
@@ -2703,6 +2723,12 @@ Mirrors:
 - <https://hand.qwinty.my/> (hand in a sheer white floral lace glove with a baroque pearl ring in soft window light)
 - <https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA> (downhill longboarding game)
 - <https://github.com/spawnite/arcade/tree/main/too-close> (multiplayer tornado chasing game)
+- <https://www.git.gp/> (racing game where your github commits build the track)
+- <https://roqueos.com.br/jogos/mare-zero> ("Red Light, Green Light" in realistic 3D)
+- <https://hotrocket93.itch.io/morbo> (first-person survival horror demo)
+- <https://tlv-alive-d26qt.spiritt.app/> (central Tel Aviv in 3D)
+- <https://gaussian-splat-lite.vercel.app/examples/#storm-meadow> (3 million procedural splats form the dunes, grass, dust and drifting seeds)
+- <https://mostlyflat.appcore.nl> (drive the Dutch coast in your browser)
 
 ## Cheatsheets
 
@@ -3562,6 +3588,7 @@ Mirrors:
 - <https://github.com/anomalyco/hex> (MacOs, Local-first voice dictation for macOS)
 - <https://github.com/adventists-ai/sophon-realtime> (an open full-duplex voice model family: it listens while you talk, hears how you say things, and answers with a voice that laughs, sighs and breathes when the moment calls for it)
 - <https://huggingface.co/inworld/voice-isolator> (Open-license (Apache-2.0) 48 kHz voice isolation for noisy speech recordings and live audio)
+- <https://huggingface.co/TelegramMessenger/TinyASR> (lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device)
 
 ### AI Música
 
@@ -3636,7 +3663,18 @@ Mirrors:
 - <https://glif.app/> (Pagada, Requiere cuenta)
 - <https://github.com/heygen-com/hyperframes> (Write HTML. Render video. Built for agents)
 - <https://cascadestudio.ai/> (Pagada, Requiere cuenta)
-- 
+- <https://github.com/museaigen/awesome-muse-prompts> (prompt collection for AI video and image generation with examples)
+- <https://huggingface.co/spaces/usmanghani996/wan-nsfw-i2v-demo> (NSFW)
+- <https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA> (NSFW)
+- <https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora> (NSFW)
+- <https://github.com/zai-org/CogVideo> (text and image to video generation)
+- <https://github.com/Lightricks/LTX-Video> (DiT-based video generation model)
+- <https://github.com/Tencent-Hunyuan/HunyuanVideo> (A Systematic Framework For Large Video Generation Model)
+- <https://github.com/Comfy-Org/ComfyUI> (modular diffusion model GUI, api and backend with a graph/nodes interface)
+- <https://github.com/Wan-Video/Wan2.2> (Open and Advanced Large-Scale Video Generative Models)
+- <https://github.com/Wan-Video/Wan2.1> (Open and Advanced Large-Scale Video Generative Models)
+- <https://slop.cc/> (Pagada, Requiere cuenta, to make music videos)
+
 #### Skills AI Video
 
 - <https://github.com/pedrovelasquez9/fragua> (Skill para Claude Code y OpenCode que edita vídeo vertical para TikTok, Reels y Shorts: quita silencios, quema subtítulos karaoke, añade cards gráficas y redacta el copy de publicación. Todo en local, sin API keys)
@@ -3817,6 +3855,8 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/moorcheh-ai/memanto>
 - <https://github.com/dmmulroy/anti-slop>
 - <https://github.com/MohamedAbdallah-14/unslop> (Make AI output sound human. Strips AI-isms (sycophancy, stock vocab, hedging stacks, em-dash pileups))
+- <https://github.com/felipebasurto/unslop-ui> (Skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules)
+- <https://github.com/gwevans/skills> (Rules that remove AI slop from UI: less text, fewer borders, better layout.)
 - <https://github.com/subsy/skill-cabinet> (A local catalog for agent skills installed on your machine)
 - <https://www.warp.dev/skill-doctor> (Optimización)
 - <https://github.com/Panniantong/Agent-Reach> (Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees)
@@ -3848,6 +3888,10 @@ Ejem [Are Repository-Level Context Files Helpful for Coding Agents?](https://arx
 - <https://github.com/cursor/plugins> (Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest)
 - <https://github.com/malonehedges/XQC-SWARM> (meme skill)
 - <https://github.com/TubeLabHQ/youtube-research-skills>
+- <https://github.com/roqueribeiro/criar-jogos> (skill that builds 3D games, from the reference image to the published game)
+- <https://github.com/adaptyteam/paywall-expert> (skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them)
+- <https://github.com/Batman313v/skills> (Colección skills que suelen estar tras páginas "Follow to Unlock")
+- <>
 
 #### Design.md
 

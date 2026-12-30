@@ -2811,6 +2811,10 @@
             "name": "https://github.com/szymonkaliski/Archivist",
             "url": "https://github.com/szymonkaliski/Archivist",
             "description": "Tool for archiving and exploring"
+          },
+          {
+            "name": "https://github.com/anomalyco/bleed",
+            "url": "https://github.com/anomalyco/bleed"
           }
         ],
         "children": [
@@ -4391,6 +4395,16 @@
                 "name": "https://teapawt.net/",
                 "url": "https://teapawt.net/",
                 "description": "Search public posts without ads, tracking, or an account"
+              },
+              {
+                "name": "https://github.com/context-dot-dev/blood-browser",
+                "url": "https://github.com/context-dot-dev/blood-browser",
+                "description": "A headless browser written in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+              },
+              {
+                "name": "https://github.com/cloudflare/kitesurf",
+                "url": "https://github.com/cloudflare/kitesurf",
+                "description": "an experimental browser engine that runs on Cloudflare Workers"
               }
             ],
             "children": []
@@ -4768,6 +4782,15 @@
             "name": "https://github.com/taleshape-com/shaper",
             "url": "https://github.com/taleshape-com/shaper",
             "description": "Visualize and share your data. All in SQL. Powered by DuckDB"
+          },
+          {
+            "name": "https://github.com/tuzuminami/symplect3d",
+            "url": "https://github.com/tuzuminami/symplect3d",
+            "description": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust"
+          },
+          {
+            "name": "https://github.com/hashgraph-online/awesome-blood",
+            "url": "https://github.com/hashgraph-online/awesome-blood"
           }
         ],
         "children": [
@@ -5716,6 +5739,10 @@
                 "name": "https://github.com/Sam721166/stick-it-up",
                 "url": "https://github.com/Sam721166/stick-it-up",
                 "description": "A collection of handcrafted vector, metallic chrome, and pixel art sticker components for React & Next.js with realistic 3D vinyl peel physics"
+              },
+              {
+                "name": "https://gaussian-splat-lite.vercel.app/docs/",
+                "url": "https://gaussian-splat-lite.vercel.app/docs/"
               }
             ],
             "children": [
@@ -7472,6 +7499,11 @@
       {
         "name": "https://freesaasrepos.surge.sh/",
         "url": "https://freesaasrepos.surge.sh/"
+      },
+      {
+        "name": "https://github.com/Darkmintis/NoCost",
+        "url": "https://github.com/Darkmintis/NoCost",
+        "description": "open-source directory of free developer tools, APIs, and services"
       }
     ],
     "children": [
@@ -8012,6 +8044,61 @@
           {
             "name": "https://kitbitz.art/",
             "url": "https://kitbitz.art/"
+          },
+          {
+            "name": "https://sketchfab.com/3d-models?features=downloadable",
+            "url": "https://sketchfab.com/3d-models?features=downloadable",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+            "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://opengameart.org/art-search-advanced?field_art_type_tid[]=10",
+            "url": "https://opengameart.org/art-search-advanced?field_art_type_tid[]=10",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://github.com/nasa/NASA-3D-Resources",
+            "url": "https://github.com/nasa/NASA-3D-Resources",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://www.sharetextures.com/",
+            "url": "https://www.sharetextures.com/",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://studio.blender.org/characters/",
+            "url": "https://studio.blender.org/characters/",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://github.com/KayKit-Game-Assets",
+            "url": "https://github.com/KayKit-Game-Assets",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://kenney.nl/assets/category:3D",
+            "url": "https://kenney.nl/assets/category:3D",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://quaternius.com/",
+            "url": "https://quaternius.com/",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://polyhaven.com/models",
+            "url": "https://polyhaven.com/models",
+            "description": "3D Assets"
+          },
+          {
+            "name": "https://huggingface.co/datasets/allenai/objaverse",
+            "url": "https://huggingface.co/datasets/allenai/objaverse",
+            "description": "3D Assets"
           }
         ],
         "children": []
@@ -8212,6 +8299,16 @@
           {
             "name": "https://www.magnific.com/search?format=search&last_filter=query&last_value=&selection=1",
             "url": "https://www.magnific.com/search?format=search&last_filter=query&last_value=&selection=1"
+          },
+          {
+            "name": "https://www.cgbookcase.com/textures",
+            "url": "https://www.cgbookcase.com/textures",
+            "description": "Texturas"
+          },
+          {
+            "name": "https://ambientcg.com/list?sort=popular",
+            "url": "https://ambientcg.com/list?sort=popular",
+            "description": "Texturas"
           }
         ],
         "children": []
@@ -10345,6 +10442,36 @@
             "name": "https://github.com/spawnite/arcade/tree/main/too-close",
             "url": "https://github.com/spawnite/arcade/tree/main/too-close",
             "description": "multiplayer tornado chasing game"
+          },
+          {
+            "name": "https://www.git.gp/",
+            "url": "https://www.git.gp/",
+            "description": "racing game where your github commits build the track"
+          },
+          {
+            "name": "https://roqueos.com.br/jogos/mare-zero",
+            "url": "https://roqueos.com.br/jogos/mare-zero",
+            "description": "\"Red Light, Green Light\" in realistic 3D"
+          },
+          {
+            "name": "https://hotrocket93.itch.io/morbo",
+            "url": "https://hotrocket93.itch.io/morbo",
+            "description": "first-person survival horror demo"
+          },
+          {
+            "name": "https://tlv-alive-d26qt.spiritt.app/",
+            "url": "https://tlv-alive-d26qt.spiritt.app/",
+            "description": "central Tel Aviv in 3D"
+          },
+          {
+            "name": "https://gaussian-splat-lite.vercel.app/examples/#storm-meadow",
+            "url": "https://gaussian-splat-lite.vercel.app/examples/#storm-meadow",
+            "description": "3 million procedural splats form the dunes, grass, dust and drifting seeds"
+          },
+          {
+            "name": "https://mostlyflat.appcore.nl",
+            "url": "https://mostlyflat.appcore.nl",
+            "description": "drive the Dutch coast in your browser"
           }
         ],
         "children": []
@@ -13813,6 +13940,11 @@
             "name": "https://huggingface.co/inworld/voice-isolator",
             "url": "https://huggingface.co/inworld/voice-isolator",
             "description": "Open-license (Apache-2.0) 48 kHz voice isolation for noisy speech recordings and live audio"
+          },
+          {
+            "name": "https://huggingface.co/TelegramMessenger/TinyASR",
+            "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+            "description": "lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device"
           }
         ],
         "children": []
@@ -14137,6 +14269,61 @@
             "name": "https://cascadestudio.ai/",
             "url": "https://cascadestudio.ai/",
             "description": "Pagada, Requiere cuenta"
+          },
+          {
+            "name": "https://github.com/museaigen/awesome-muse-prompts",
+            "url": "https://github.com/museaigen/awesome-muse-prompts",
+            "description": "prompt collection for AI video and image generation with examples"
+          },
+          {
+            "name": "https://huggingface.co/spaces/usmanghani996/wan-nsfw-i2v-demo",
+            "url": "https://huggingface.co/spaces/usmanghani996/wan-nsfw-i2v-demo",
+            "description": "NSFW"
+          },
+          {
+            "name": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+            "url": "https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA",
+            "description": "NSFW"
+          },
+          {
+            "name": "https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora",
+            "url": "https://huggingface.co/axiomofmind/Moss-image-nsfw-uncensored-lora",
+            "description": "NSFW"
+          },
+          {
+            "name": "https://github.com/zai-org/CogVideo",
+            "url": "https://github.com/zai-org/CogVideo",
+            "description": "text and image to video generation"
+          },
+          {
+            "name": "https://github.com/Lightricks/LTX-Video",
+            "url": "https://github.com/Lightricks/LTX-Video",
+            "description": "DiT-based video generation model"
+          },
+          {
+            "name": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+            "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+            "description": "A Systematic Framework For Large Video Generation Model"
+          },
+          {
+            "name": "https://github.com/Comfy-Org/ComfyUI",
+            "url": "https://github.com/Comfy-Org/ComfyUI",
+            "description": "modular diffusion model GUI, api and backend with a graph/nodes interface"
+          },
+          {
+            "name": "https://github.com/Wan-Video/Wan2.2",
+            "url": "https://github.com/Wan-Video/Wan2.2",
+            "description": "Open and Advanced Large-Scale Video Generative Models"
+          },
+          {
+            "name": "https://github.com/Wan-Video/Wan2.1",
+            "url": "https://github.com/Wan-Video/Wan2.1",
+            "description": "Open and Advanced Large-Scale Video Generative Models"
+          },
+          {
+            "name": "https://slop.cc/",
+            "url": "https://slop.cc/",
+            "description": "Pagada, Requiere cuenta, to make music videos"
           }
         ],
         "children": [
@@ -14922,6 +15109,16 @@
                 "description": "Make AI output sound human. Strips AI-isms (sycophancy, stock vocab, hedging stacks, em-dash pileups)"
               },
               {
+                "name": "https://github.com/felipebasurto/unslop-ui",
+                "url": "https://github.com/felipebasurto/unslop-ui",
+                "description": "Skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules"
+              },
+              {
+                "name": "https://github.com/gwevans/skills",
+                "url": "https://github.com/gwevans/skills",
+                "description": "Rules that remove AI slop from UI: less text, fewer borders, better layout."
+              },
+              {
                 "name": "https://github.com/subsy/skill-cabinet",
                 "url": "https://github.com/subsy/skill-cabinet",
                 "description": "A local catalog for agent skills installed on your machine"
@@ -15069,6 +15266,21 @@
               {
                 "name": "https://github.com/TubeLabHQ/youtube-research-skills",
                 "url": "https://github.com/TubeLabHQ/youtube-research-skills"
+              },
+              {
+                "name": "https://github.com/roqueribeiro/criar-jogos",
+                "url": "https://github.com/roqueribeiro/criar-jogos",
+                "description": "skill that builds 3D games, from the reference image to the published game"
+              },
+              {
+                "name": "https://github.com/adaptyteam/paywall-expert",
+                "url": "https://github.com/adaptyteam/paywall-expert",
+                "description": "skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them"
+              },
+              {
+                "name": "https://github.com/Batman313v/skills",
+                "url": "https://github.com/Batman313v/skills",
+                "description": "Colección skills que suelen estar tras páginas \"Follow to Unlock\""
               }
             ],
             "children": []
