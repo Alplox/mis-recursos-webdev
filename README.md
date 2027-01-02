@@ -1110,6 +1110,7 @@ Mirrors:
 - <https://www.hibi.garden/>
 - <https://github.com/s1dashu/quiet-md>
 - <https://www.riddled.ai/>
+- <https://github.com/nomo-md/nomo>
 
 #### Screen Recorder/Capturar Pantalla
 
@@ -1216,6 +1217,7 @@ Mirrors:
 - <https://wrenbrowser.com/> (MacOs)
 - <https://zephium.app/> (AI)
 - <https://github.com/szymonkaliski/cartographist> (experimental web browser optimized for rabbit-holing)
+- <https://github.com/ardia-browser/ardia>
 
 #### Web crawling
 
@@ -1338,6 +1340,9 @@ Mirrors:
 - <https://github.com/taleshape-com/shaper> (Visualize and share your data. All in SQL. Powered by DuckDB)
 - <https://github.com/tuzuminami/symplect3d> (CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust)
 - <https://github.com/hashgraph-online/awesome-blood>
+- <https://zed-industries.github.io/awesome-gpui/>
+- <https://gpui.rs/> (A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes)
+- <https://gpui-kit.com/> (Rust UI framework)
 
 #### JS Recursos
 
@@ -2729,6 +2734,7 @@ Mirrors:
 - <https://tlv-alive-d26qt.spiritt.app/> (central Tel Aviv in 3D)
 - <https://gaussian-splat-lite.vercel.app/examples/#storm-meadow> (3 million procedural splats form the dunes, grass, dust and drifting seeds)
 - <https://mostlyflat.appcore.nl> (drive the Dutch coast in your browser)
+- <https://moonrally.racing/>
 
 ## Cheatsheets
 
@@ -4334,6 +4340,7 @@ También conocidos como: pagan por tarea
 - <https://higo.wtf/> (AI, Telegram Bot)
 - <https://github.com/Overrid3CL/cv-tailor> (Turn your AI agent into your job-application assistant with MCP)
 - <https://github.com/elC0mpa/cv-tailor-skill> (A global AI agent skill for tailoring results-oriented Markdown CVs from your role-specific base CVs and a personal facts.md guardrails file)
+- <https://github.com/dobleuuw/buscaempleo> (Agente de búsqueda de empleo TI en Chile (Get on Board + Jooble))
 
 #### CV
 

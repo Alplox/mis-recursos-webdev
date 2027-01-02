@@ -3881,6 +3881,10 @@
               {
                 "name": "https://www.riddled.ai/",
                 "url": "https://www.riddled.ai/"
+              },
+              {
+                "name": "https://github.com/nomo-md/nomo",
+                "url": "https://github.com/nomo-md/nomo"
               }
             ],
             "children": []
@@ -4268,6 +4272,10 @@
                 "name": "https://github.com/szymonkaliski/cartographist",
                 "url": "https://github.com/szymonkaliski/cartographist",
                 "description": "experimental web browser optimized for rabbit-holing"
+              },
+              {
+                "name": "https://github.com/ardia-browser/ardia",
+                "url": "https://github.com/ardia-browser/ardia"
               }
             ],
             "children": []
@@ -4791,6 +4799,20 @@
           {
             "name": "https://github.com/hashgraph-online/awesome-blood",
             "url": "https://github.com/hashgraph-online/awesome-blood"
+          },
+          {
+            "name": "https://zed-industries.github.io/awesome-gpui/",
+            "url": "https://zed-industries.github.io/awesome-gpui/"
+          },
+          {
+            "name": "https://gpui.rs/",
+            "url": "https://gpui.rs/",
+            "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes"
+          },
+          {
+            "name": "https://gpui-kit.com/",
+            "url": "https://gpui-kit.com/",
+            "description": "Rust UI framework"
           }
         ],
         "children": [
@@ -10472,6 +10494,10 @@
             "name": "https://mostlyflat.appcore.nl",
             "url": "https://mostlyflat.appcore.nl",
             "description": "drive the Dutch coast in your browser"
+          },
+          {
+            "name": "https://moonrally.racing/",
+            "url": "https://moonrally.racing/"
           }
         ],
         "children": []
@@ -17045,6 +17071,11 @@
             "name": "https://github.com/elC0mpa/cv-tailor-skill",
             "url": "https://github.com/elC0mpa/cv-tailor-skill",
             "description": "A global AI agent skill for tailoring results-oriented Markdown CVs from your role-specific base CVs and a personal facts.md guardrails file"
+          },
+          {
+            "name": "https://github.com/dobleuuw/buscaempleo",
+            "url": "https://github.com/dobleuuw/buscaempleo",
+            "description": "Agente de búsqueda de empleo TI en Chile (Get on Board + Jooble)"
           }
         ],
         "children": [
