@@ -14,7 +14,7 @@ Colección de todo sitio (útil) que he ido encontrando durante mí proceso de a
 Mirrors:
 
 - <https://raindrop.io/Alplox/mis-recursos-webdev-64067715>
-- <https://rentry.co/mis-recursos-webdev>
+- <https://gist.github.com/Alplox/4a4888046740c49feccc8f4904581403>
 
 ## Tabla de contenido
 
